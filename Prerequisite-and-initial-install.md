@@ -1,4 +1,4 @@
-# AlarmMon
+# AlarmMon Using SNMP Trap 
 
 
 To log all SNMP traps received on your system, follow these steps based on your OS:
